@@ -1,2 +1,4 @@
 /.vscode/
 **/__pycache__/
+firebase/config_key.json
+**/config_key.json
